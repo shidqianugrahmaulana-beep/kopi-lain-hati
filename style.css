@@ -1,0 +1,152 @@
+/* Custom CSS untuk mempercantik Tailwind */
+body {
+    scroll-behavior: smooth;
+}
+
+.section-full {
+    min-height: 100vh;
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #da251c;
+}
+
+.section-title {
+    font-size: 1.875rem;
+    font-weight: 900;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.menu-card {
+    background-color: #111;
+    border: 1px solid #222;
+    padding: 1rem;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-add {
+    background-color: #da251c;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background-color: white;
+    color: #da251c;
+}
+
+.checkout-card {
+    background-color: #111;
+    border: 1px solid #222;
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.checkout-title {
+    font-style: italic;
+    color: #da251c;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.checkout-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.625rem;
+    font-weight: 700;
+    color: #555;
+    border-bottom: 1px solid #222;
+    padding-bottom: 0.5rem;
+}
+
+.total-bar {
+    border-top: 1px dashed #444;
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.25rem;
+}
+
+.input-label {
+    font-size: 0.625rem;
+    font-weight: 900;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.btn-opt, .btn-pay {
+    border: 1px solid #333;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.btn-opt.active, .btn-pay:hover {
+    background-color: #da251c;
+    border-color: #da251c;
+}
+
+.input-dark {
+    width: 100%;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    font-size: 0.875rem;
+    outline: none;
+}
+
+.input-dark:focus {
+    border-color: #da251c;
+}
+
+.btn-confirm {
+    width: 100%;
+    background-color: #da251c;
+    color: white;
+    font-weight: 900;
+    padding: 1rem;
+    border-radius: 1rem;
+    transition: 0.3s;
+}
+
+.promo-box {
+    background: linear-gradient(to bottom right, #7f1d1d, #450a0a);
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    text-align: center;
+}
+
+.galery-img {
+    border-radius: 1rem;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.galery-img:hover {
+    opacity: 0.5;
+}
+
+.btn-main {
+    background-color: #da251c;
+    padding: 1rem 2.5rem;
+    border-radius: 9999px;
+    font-weight: 900;
+    transition: 0.3s;
+}

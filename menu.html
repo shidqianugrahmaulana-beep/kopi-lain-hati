@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Kopi Lain Hati</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-white font-['Inter']">
+    <nav class="p-8">
+        <ul class="flex justify-center space-x-10 text-xs font-bold uppercase tracking-widest">
+            <li><a href="index.html" class="hover:text-red-600">Beranda</a></li>
+            <li><a href="menu.html" class="text-red-600">Pesan/Menu</a></li>
+            <li><a href="promo.html" class="hover:text-red-600">Promo</a></li>
+            <li><a href="galery.html" class="hover:text-red-600">Galery</a></li>
+        </ul>
+    </nav>
+
+    <div class="max-w-xl mx-auto p-6">
+        <h2 class="text-center text-red-600 font-black italic text-3xl mb-10">PERIKSA PESANAN</h2>
+
+        <div class="border border-zinc-800 bg-zinc-950 rounded-2xl p-6 mb-6">
+            <div class="flex justify-between text-[10px] font-bold text-zinc-600 mb-4 border-b border-zinc-900 pb-2 uppercase tracking-widest">
+                <span>ITEM</span>
+                <span>SUBTOTAL</span>
+            </div>
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h3 class="font-black text-sm uppercase">KROKET KENTANG</h3>
+                    <p class="text-zinc-500 text-xs mt-1">15.000 <span class="mx-2 text-red-600">x</span> 1</p>
+                </div>
+                <div class="font-black text-xl text-red-600">15.000</div>
+            </div>
+             <input type="text" class="form-control form-control-sm mt-2" name="note[0]" placeholder="Catatan" autocomplete="off">
+            <div class="border-t border-dashed border-zinc-800 pt-4 flex justify-between items-center">
+                <span class="font-black text-sm">TOTAL</span>
+                <span class="text-2xl font-black text-red-600">Rp 15.000</span>
+            </div>
+        </div>
+
+        <div class="space-y-6">
+            <div>
+                <label class="text-[10px] font-black text-zinc-500 uppercase mb-3 block">PILIH JENIS PESANAN</label>
+                <div class="grid grid-cols-2 gap-4">
+                    <button class="border border-red-600 bg-red-600 py-3 rounded-xl text-xs font-bold uppercase">Take Away</button>
+                    <button class="border border-zinc-800 py-3 rounded-xl text-xs font-bold uppercase hover:border-red-600 transition">Dine In</button>
+                </div>
+            </div>
+
+            <div>
+                <label class="text-[10px] font-black text-zinc-500 uppercase mb-3 block">PILIH METODE PEMBAYARAN</label>
+                <div class="grid grid-cols-3 gap-2">
+                    <button class="border border-zinc-800 p-2 rounded-lg text-[10px] font-bold hover:bg-red-600 hover:border-red-600 transition uppercase">Cash</button>
+                    <button class="border border-zinc-800 p-2 rounded-lg text-[10px] font-bold hover:bg-red-600 hover:border-red-600 transition uppercase">QRIS</button>
+                    <button class="border border-zinc-800 p-2 rounded-lg text-[10px] font-bold hover:bg-red-600 hover:border-red-600 transition uppercase">GoPay</button>
+                    <button class="border border-zinc-800 p-2 rounded-lg text-[10px] font-bold hover:bg-red-600 hover:border-red-600 transition uppercase">Ovo</button>
+                    <button class="border border-zinc-800 p-2 rounded-lg text-[10px] font-bold hover:bg-red-600 hover:border-red-600 transition uppercase">Debit</button>
+                    <button class="border border-zinc-800 p-2 rounded-lg text-[10px] font-bold hover:bg-red-600 hover:border-red-600 transition uppercase">Shopee</button>
+                </div>
+            </div>
+
+            <div class="space-y-4 pt-4 border-t border-zinc-900">
+                <label class="text-[10px] font-black text-zinc-500 uppercase block">Isi Data Diri</label>
+                <input type="text" placeholder="NAMA" class="w-full bg-zinc-950 border border-zinc-800 p-4 rounded-xl text-xs outline-none focus:border-red-600">
+                <input type="text" placeholder="NOMOR HP / WHATSAPP" class="w-full bg-zinc-950 border border-zinc-800 p-4 rounded-xl text-xs outline-none focus:border-red-600">
+                <div>
+                    <input type="password" placeholder="PIN PESANAN" class="w-full bg-zinc-950 border border-zinc-800 p-4 rounded-xl text-xs outline-none focus:border-red-600">
+                    <p class="text-[9px] text-zinc-600 mt-2 uppercase italic">* Silahkan minta PIN ke kasir</p>
+                </div>
+            </div>
+
+            <button class="w-full bg-red-600 py-5 rounded-2xl font-black text-sm uppercase shadow-xl shadow-red-900/20 hover:scale-[1.02] transition">Kirim Pesanan</button>
+        </div>
+    </div>
+</body>
+</html>
